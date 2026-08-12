@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Admin sidebar scrollbar */
+.sidebar-nav::-webkit-scrollbar {
+    width: 4px;
+}
+.sidebar-nav::-webkit-scrollbar-track {
+    background: #1f2937; /* gray-800 */
+}
+.sidebar-nav::-webkit-scrollbar-thumb {
+    background: #4b5563; /* gray-600 */
+    border-radius: 2px;
+}
+.sidebar-nav::-webkit-scrollbar-thumb:hover {
+    background: #6b7280; /* gray-500 */
+}
+/* Firefox */
+.sidebar-nav {
+    scrollbar-width: thin;
+    scrollbar-color: #4b5563 #1f2937;
+}

@@ -1,0 +1,1 @@
+@include('tenant.layouts.app')
